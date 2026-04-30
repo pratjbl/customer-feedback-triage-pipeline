@@ -1,0 +1,14 @@
+[
+  {"id": "tk-001", "text": "The new dashboard is amazing — please add a dark mode option!"},
+  {"id": "tk-002", "text": "I was charged twice this month. I want a refund immediately."},
+  {"id": "tk-003", "text": "App crashes every time I try to upload a CSV. Stack trace attached."},
+  {"id": "tk-004", "text": "How do I export my data to Excel?"},
+  {"id": "tk-005", "text": "Locked out of my account after MFA reset. Cannot sign in."},
+  {"id": "tk-006", "text": "Absolutely terrible experience. The product is broken and useless."},
+  {"id": "tk-007", "text": "Thank you for the quick fix on the billing issue, much appreciated."},
+  {"id": "tk-008", "text": "Wondering if you support SAML SSO for enterprise plans."},
+  {"id": "tk-009", "text": "Would be great if reports could be scheduled by email."},
+  {"id": "tk-010", "text": "Login page returns a 500 error on Safari. Very frustrating."},
+  {"id": "tk-011", "text": "Invoice does not match the subscription tier I selected."},
+  {"id": "tk-012", "text": "Love the new analytics view, fantastic work team!"}
+]

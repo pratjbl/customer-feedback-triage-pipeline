@@ -1,0 +1,269 @@
+{
+  "summary": {
+    "total": 12,
+    "by_sentiment": {
+      "positive": 4,
+      "negative": 3,
+      "neutral": 4,
+      "very_negative": 1
+    },
+    "by_intent": {
+      "Feature Request": 2,
+      "Praise": 3,
+      "Refund": 1,
+      "Billing Issue": 3,
+      "Bug Report": 3,
+      "General Inquiry": 2,
+      "Account Access": 2,
+      "Complaint": 2
+    },
+    "priority_queue": [
+      {
+        "text": "I was charged twice this month. I want a refund immediately.",
+        "sentiment": "negative",
+        "sentiment_score": 0.7,
+        "intents": [
+          {
+            "label": "Refund",
+            "score": 0.5
+          },
+          {
+            "label": "Billing Issue",
+            "score": 0.5
+          }
+        ],
+        "backend": "lexicon-mock"
+      },
+      {
+        "text": "App crashes every time I try to upload a CSV. Stack trace attached.",
+        "sentiment": "negative",
+        "sentiment_score": 0.7,
+        "intents": [
+          {
+            "label": "Bug Report",
+            "score": 0.5
+          }
+        ],
+        "backend": "lexicon-mock"
+      },
+      {
+        "text": "Absolutely terrible experience. The product is broken and useless.",
+        "sentiment": "very_negative",
+        "sentiment_score": 0.95,
+        "intents": [
+          {
+            "label": "Complaint",
+            "score": 0.5
+          },
+          {
+            "label": "Bug Report",
+            "score": 0.5
+          }
+        ],
+        "backend": "lexicon-mock"
+      },
+      {
+        "text": "Login page returns a 500 error on Safari. Very frustrating.",
+        "sentiment": "negative",
+        "sentiment_score": 0.7,
+        "intents": [
+          {
+            "label": "Complaint",
+            "score": 0.5
+          },
+          {
+            "label": "Bug Report",
+            "score": 0.5
+          },
+          {
+            "label": "Account Access",
+            "score": 0.5
+          }
+        ],
+        "backend": "lexicon-mock"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "text": "The new dashboard is amazing \u2014 please add a dark mode option!",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Feature Request",
+          "score": 0.5
+        },
+        {
+          "label": "Praise",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-001"
+    },
+    {
+      "text": "I was charged twice this month. I want a refund immediately.",
+      "sentiment": "negative",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Refund",
+          "score": 0.5
+        },
+        {
+          "label": "Billing Issue",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-002"
+    },
+    {
+      "text": "App crashes every time I try to upload a CSV. Stack trace attached.",
+      "sentiment": "negative",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Bug Report",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-003"
+    },
+    {
+      "text": "How do I export my data to Excel?",
+      "sentiment": "neutral",
+      "sentiment_score": 0.55,
+      "intents": [
+        {
+          "label": "General Inquiry",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-004"
+    },
+    {
+      "text": "Locked out of my account after MFA reset. Cannot sign in.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.55,
+      "intents": [
+        {
+          "label": "Account Access",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-005"
+    },
+    {
+      "text": "Absolutely terrible experience. The product is broken and useless.",
+      "sentiment": "very_negative",
+      "sentiment_score": 0.95,
+      "intents": [
+        {
+          "label": "Complaint",
+          "score": 0.5
+        },
+        {
+          "label": "Bug Report",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-006"
+    },
+    {
+      "text": "Thank you for the quick fix on the billing issue, much appreciated.",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Billing Issue",
+          "score": 0.5
+        },
+        {
+          "label": "Praise",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-007"
+    },
+    {
+      "text": "Wondering if you support SAML SSO for enterprise plans.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.55,
+      "intents": [
+        {
+          "label": "General Inquiry",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-008"
+    },
+    {
+      "text": "Would be great if reports could be scheduled by email.",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Feature Request",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-009"
+    },
+    {
+      "text": "Login page returns a 500 error on Safari. Very frustrating.",
+      "sentiment": "negative",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Complaint",
+          "score": 0.5
+        },
+        {
+          "label": "Bug Report",
+          "score": 0.5
+        },
+        {
+          "label": "Account Access",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-010"
+    },
+    {
+      "text": "Invoice does not match the subscription tier I selected.",
+      "sentiment": "neutral",
+      "sentiment_score": 0.55,
+      "intents": [
+        {
+          "label": "Billing Issue",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-011"
+    },
+    {
+      "text": "Love the new analytics view, fantastic work team!",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "intents": [
+        {
+          "label": "Praise",
+          "score": 0.5
+        }
+      ],
+      "backend": "lexicon-mock",
+      "id": "tk-012"
+    }
+  ]
+}

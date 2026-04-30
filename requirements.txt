@@ -1,0 +1,4 @@
+# Optional model stack — lexicon fallback works without these.
+transformers>=4.41
+torch>=2.2
+tokenizers>=0.15
